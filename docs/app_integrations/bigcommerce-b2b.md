@@ -389,6 +389,239 @@ The configuration fields are the same for all triggers - refer to the screenshot
 ```
 ---
 
+#### Companies Updated
+
+Companies Updated trigger is used to fetch existing company records that were modified in BigCommerce B2B based on a specified time and limit. Records are returned in ascending order of their last updated time.
+
+##### Configuration Fields
+
+| Field | Description |
+|-------|-------------|
+| Fetch Data Since | Specify the date and time from which updated company records are fetched. (e.g., "01/04/2024 05:58") |
+| Limit | Define the number of records to retrieve. (e.g., "10" or "1") |
+
+:::note
+Fetch Data Since is mandatory. Limit can be adjusted based on how many records you want to retrieve.
+:::
+
+Click on **Continue**, then **Run** node.
+
+---
+
+##### Example Configuration
+
+:::note
+The configuration fields are the same for all triggers - refer to the screenshot above.
+:::
+
+---
+
+##### Result
+
+```json
+[
+  {
+    "companyId": 12477968,
+    "companyName": "Great Buys",
+    "bcGroupName": "Great Buys",
+    "companyStatus": 1,
+    "catalogId": null,
+    "catalogName": null,
+    "companyEmail": "admin@example.com",
+    "companyPhone": "1234567890",
+    "addressLine1": "512 Bluebonnet Lane",
+    "addressLine2": "Building 2",
+    "city": "Austin",
+    "state": "Alabama",
+    "country": "United States",
+    "zipCode": "78726",
+    "createdAt": 1775463807,
+    "updatedAt": 1775733017,
+    "uuid": "",
+    "priceListAssign": [],
+    "bcGroupId": 297,
+    "parentCompany": {
+      "id": null,
+      "name": ""
+    }
+  }
+]
+```
+---
+
+#### Users Updated
+
+Users Updated trigger is used to fetch existing B2B company user records that were modified in BigCommerce B2B based on a specified time and limit.
+
+##### Configuration Fields
+
+| Field | Description |
+|-------|-------------|
+| Fetch Data Since | Specify the date and time from which updated user records are fetched. (e.g., "01/04/2024 05:58") |
+| Limit | Define the number of records to retrieve. (e.g., "10" or "1") |
+
+:::note
+Fetch Data Since is mandatory. Limit can be adjusted based on how many records you want to retrieve.
+:::
+
+Click on **Continue**, then **Run** node.
+
+---
+
+##### Example Configuration
+
+:::note
+The configuration fields are the same for all triggers - refer to the screenshot above.
+:::
+
+---
+
+##### Result
+
+```json
+[
+  {
+    "id": 8230776,
+    "createdAt": 1722320861,
+    "updatedAt": 1752047976,
+    "firstName": "AEC TEST",
+    "lastName": "AEC Last Name",
+    "email": "aec.admin@aec.com",
+    "phoneNumber": "",
+    "role": 0,
+    "customerId": 142,
+    "companyId": 6077549,
+    "uuid": "",
+    "channelList": [
+      {
+        "channelId": 1,
+        "channelName": "aec",
+        "iconUrl": "https://s3.amazonaws.com/bc-channel-platform/channel-icons/bigcommerce.svg"
+      }
+    ],
+    "companyRoleId": 12793,
+    "companyRoleName": "Admin"
+  }
+]
+```
+---
+
+#### New Company Addresses Created
+
+New Company Addresses Created trigger is used to fetch newly added billing or shipping addresses of B2B companies in BigCommerce B2B based on a specified time and limit.
+
+##### Configuration Fields
+
+| Field | Description |
+|-------|-------------|
+| Fetch Data Since | Specify the date and time to fetch new company address records. (e.g., "01/04/2024 05:58") |
+| Limit | Define the number of records to retrieve. (e.g., "10" or "1") |
+
+:::note
+Fetch Data Since is mandatory. Limit can be adjusted based on how many records you want to retrieve.
+:::
+
+Click on **Continue**, then **Run** node.
+
+---
+
+##### Example Configuration
+
+:::note
+The configuration fields are the same for all triggers - refer to the screenshot above.
+:::
+
+---
+
+##### Result
+
+```json
+[
+  {
+    "addressId": 35205391,
+    "firstName": "John",
+    "lastName": "Doe",
+    "phoneNumber": "1234567890",
+    "zipCode": "78726",
+    "addressLine1": "512 Bluebonnet Lane",
+    "addressLine2": "Building 2",
+    "city": "Austin",
+    "stateName": "Texas",
+    "countryName": "United States",
+    "stateCode": "TX",
+    "countryCode": "US",
+    "companyId": "12477968",
+    "isBilling": true,
+    "isShipping": true,
+    "isDefaultBilling": false,
+    "isDefaultShipping": false,
+    "label": "",
+    "externalId": null,
+    "createdAt": 1775463807,
+    "updatedAt": 1775463807
+  }
+]
+```
+---
+
+#### Company Addresses Updated
+
+Company Addresses Updated trigger is used to fetch existing B2B company addresses that were modified in BigCommerce B2B based on a specified time and limit.
+
+##### Configuration Fields
+
+| Field | Description |
+|-------|-------------|
+| Fetch Data Since | Specify the date and time from which updated company address records are fetched. (e.g., "01/04/2024 05:58") |
+| Limit | Define the number of records to retrieve. (e.g., "10" or "1") |
+
+:::note
+Fetch Data Since is mandatory. Limit can be adjusted based on how many records you want to retrieve.
+:::
+
+Click on **Continue**, then **Run** node.
+
+---
+
+##### Example Configuration
+
+:::note
+The configuration fields are the same for all triggers - refer to the screenshot above.
+:::
+
+---
+
+##### Result
+
+```json
+[
+  {
+    "addressId": 35205391,
+    "firstName": "John",
+    "lastName": "Doe",
+    "phoneNumber": "1234567890",
+    "zipCode": "78726",
+    "addressLine1": "512 Bluebonnet Lane",
+    "addressLine2": "Building 2",
+    "city": "Austin",
+    "stateName": "Texas",
+    "countryName": "United States",
+    "stateCode": "TX",
+    "countryCode": "US",
+    "companyId": "12477968",
+    "isBilling": true,
+    "isShipping": false,
+    "isDefaultBilling": true,
+    "isDefaultShipping": false,
+    "label": "Head Office",
+    "externalId": null,
+    "createdAt": 1775463807,
+    "updatedAt": 1775733017
+  }
+]
+```
+---
+
   </TabItem>
   <TabItem value="actions" label="Actions">
 
