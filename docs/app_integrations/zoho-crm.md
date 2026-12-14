@@ -136,8 +136,11 @@ Here is a list of the available triggers and actions for Zoho CRM:
 
 - **New Lead Created** — Triggers a workflow whenever a new lead is created in Zoho CRM.
 - **Lead Updated** — Triggers a workflow whenever an existing lead is updated in Zoho CRM.
+- **Lead Status Updated** — Triggers a workflow whenever a lead is updated to the lead status you specify (e.g., Contacted, Qualified) in Zoho CRM.
+- **Lead Status Lost** — Triggers a workflow whenever a lead's status is updated to Lost Lead in Zoho CRM.
 - **New Account Created** — Triggers a workflow whenever a new account is created in Zoho CRM.
 - **New Deal Created** — Triggers a workflow whenever a new deal is created in Zoho CRM.
+- **Deal Updated** — Triggers a workflow whenever an existing deal is updated in Zoho CRM.
 - **New Quote Created** — Triggers a workflow whenever a new quote is created in Zoho CRM.
 - **New Sales Order Created** — Triggers a workflow whenever a new sales order is created in Zoho CRM.
 - **New Task Created** — Triggers a workflow whenever a new task is created in Zoho CRM.

@@ -1760,6 +1760,86 @@ Click on the **Continue** button, then **Run** the node.
 
 ------------------
 
+#### Cancel a sales quotation
+
+**Cancel a Sales Quotation** action cancels an open sales quotation in SAP Business One. Once cancelled, the quotation is marked as cancelled and can no longer be copied to a sales order.
+
+This action is commonly used to **void incorrect quotations**, **handle customer rejections**, or **sync quotation cancellations from a CRM or eCommerce system**.
+
+:::note
+Only open quotations can be cancelled, and a cancelled quotation cannot be reopened. Use **Close a sales quotation** instead if you want to keep the quotation as a valid, completed record.
+:::
+
+##### Select the Credential and Action Event
+
+Select your SAP Business One credential and choose the **Cancel a sales quotation** action event.
+
+Click on the **Continue** button.
+
+---------
+
+##### Configuration Fields
+
+| Field          | Description |
+|---------------|---------------|
+| Sales quotation | Select the quotation to cancel. The dropdown lists open quotations as `DocNum - Customer name`, newest first. You can also map a `DocEntry` value from a previous step. (e.g., "503") |
+
+Click on the **Continue** button, then **Run** the node.
+
+---------
+
+##### Result
+```json
+[
+  {
+    "_pair_index": 0,
+    "value": ""
+  }
+]
+```
+
+------------------
+
+#### Close a sales quotation
+
+**Close a Sales Quotation** action closes an open sales quotation in SAP Business One so it can no longer be copied to a sales order. Unlike cancelling, closing keeps the quotation as a valid, completed document.
+
+This action is commonly used to **close expired or lost quotations**, **close quotations that were fulfilled outside SAP Business One**, or **clean up open quotations in bulk**.
+
+:::note
+Only open quotations can be closed, and a closed quotation cannot be reopened through this action.
+:::
+
+##### Select the Credential and Action Event
+
+Select your SAP Business One credential and choose the **Close a sales quotation** action event.
+
+Click on the **Continue** button.
+
+---------
+
+##### Configuration Fields
+
+| Field          | Description |
+|---------------|---------------|
+| Sales quotation | Select the quotation to close. The dropdown lists open quotations as `DocNum - Customer name`, newest first. You can also map a `DocEntry` value from a previous step. (e.g., "503") |
+
+Click on the **Continue** button, then **Run** the node.
+
+---------
+
+##### Result
+```json
+[
+  {
+    "_pair_index": 0,
+    "value": ""
+  }
+]
+```
+
+------------------
+
 ### Orders Actions
 
 #### Get an sales order by customer reference no
