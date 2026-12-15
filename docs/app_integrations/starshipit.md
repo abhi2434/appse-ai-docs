@@ -55,7 +55,7 @@ Every application has a pre-defined set of triggers and actions that allow users
 
 ### Triggers
 
-- Orders shipped - Triggers when orders are shipped in Starshipit. Returns each order with its order number, carrier, service and tracking number, ready to create a delivery.
+- Orders shipped - Triggers when orders are shipped in Starshipit. Returns each order with its order number, carrier, service and tracking number, ready to create a delivery. Orders updated after shipping, such as a tracking correction, can trigger the workflow again, so make the first step safe to repeat.
 
 ### Actions
 
@@ -73,17 +73,17 @@ Every application has a pre-defined set of triggers and actions that allow users
 > Product Actions
 
 - Add product - Add a product to the Starshipit product catalogue with SKU, description, weight and dimensions. Returns the new product ID.
-- Get products by SKU - Search the Starshipit product catalogue by SKU or title. Use it before Update product to find the product ID, or to decide whether to add the product.
-- Update product - Update an existing Starshipit product by its product ID.
+- Search products - Search the Starshipit product catalogue by SKU or title. Use it before Update product to find the product ID, or to decide whether to add the product.
+- Update product - Update an existing Starshipit product by its product ID. Starshipit replaces the whole product, so fields you do not map are cleared.
 
 > Address Book Actions
 
 - Create address book contact - Add a customer as a contact in the Starshipit address book. Returns the new contact ID to store on the customer record.
-- List address book contacts - Return contacts from the Starshipit address book, one page at a time. Use it to look up a contact ID by contact code or email.
+- List address book contacts - Return contacts from the Starshipit address book, one page at a time. To find a contact ID, read the pages and match on contact code or email in a following filter step.
 - Update address book contact - Update an existing address book contact by its contact ID. Send the full contact, as Starshipit replaces the saved details.
 
 ---
 
 ## Support
 
-Contact the support team at [support@appse.ai](mailto:support@appse.ai).
+Contact the support team at [support@appseconnect.com](mailto:support@appseconnect.com).
