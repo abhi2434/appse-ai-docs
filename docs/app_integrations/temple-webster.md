@@ -20,7 +20,7 @@ To connect Temple & Webster, you need the **supplier API key** issued by the Tem
 | Cloudflare Access Client ID     | `CF-Access-Client-Id`. Required for **Staging** only; leave it blank for **Production**.                            |
 | Cloudflare Access Client Secret | `CF-Access-Client-Secret`. Required for **Staging** only; leave it blank for **Production**.                        |
 
-<img src="/img/credentials/temple-webster/temple-webster-credential.png" alt="Temple & Webster credential form" width="700"/>
+<img src="/img/credentials/temple-webster/credential-add.png" alt="Temple & Webster credential form" width="700"/>
 
 ### Step-by-Step Guide
 
@@ -113,4 +113,4 @@ Triggers return purchase order numbers only. To get line items, addresses and ca
 
 ## Support
 
-Need help? Contact our support team at [support@appse.ai](mailto:support@appse.ai)
+Contact the support team at [support@appseconnect.com](mailto:support@appseconnect.com).
